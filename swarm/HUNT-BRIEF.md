@@ -12,7 +12,7 @@ worth nothing.
 Lean 4.33.1 with Mathlib at `/opt/mathlib`; `LEAN_PATH` is already exported so `import Mathlib` needs
 no build. `lean <file>` elaborates; there is no pinned Lake build here.
 
-What it contains, in one paragraph: 69 kernel-checked theorems about rank-two Coxeter data.
+What it contains, in one paragraph: 87 kernel-checked declarations (69 theorems and 18 public lemmas) about rank-two Coxeter data.
 `RankTwoCertificate.lean` — the integral reflection model `V = ℤ × ℤ`, `s1 a`, `s2 b`, `step`,
 `iter`, `HasExactPeriod`, and period certificates 2/3/4/6 plus affine drift and the golden
 obstruction. `DihedralBridge.lean` — `(CoxeterMatrix.I m).Group ≃* DihedralGroup (m + 2)`.

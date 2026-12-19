@@ -291,10 +291,13 @@ def main() -> int:
                if n in submitted and submitted[n] != text]
     missing = [n for n, _ in canonical if n not in submitted]
     extra = [n for n in submitted if n not in dict(canonical)]
-    parity_ok = not changed and (args.partial or not missing)
+    covered = [n for n, _ in canonical if n in submitted]
+    # --partial allows a subset of targets, never none: a file that proves nothing (an
+    # import-only submission, say) must not pass.
+    parity_ok = not changed and len(covered) > 0 and (args.partial or not missing)
     report["checks"]["statement_parity"] = {
         "ok": parity_ok, "changed": changed, "missing": missing, "extra": extra,
-        "targets": len(canonical), "covered": len(canonical) - len(missing)}
+        "targets": len(canonical), "covered": len(covered), "covered_names": covered}
 
     # 3. compile
     shutil.copy(submission, os.path.join(WORK, "Submission.lean"))

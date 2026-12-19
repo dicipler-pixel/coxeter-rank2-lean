@@ -6,7 +6,7 @@
 
 [![Lean proof check](https://github.com/dicipler-pixel/coxeter-rank2-lean/actions/workflows/build.yml/badge.svg)](https://github.com/dicipler-pixel/coxeter-rank2-lean/actions/workflows/build.yml)
 ![Lean](https://img.shields.io/badge/Lean-v4.33.0-blue)
-![Theorems](https://img.shields.io/badge/theorems-69-2EA043)
+![Theorems](https://img.shields.io/badge/theorems-87-2EA043)
 ![sorry](https://img.shields.io/badge/sorry-0-2EA043)
 ![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey)
 ![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-lightgrey)
@@ -68,8 +68,8 @@ reflection model; what they do and do not establish is set out in
 | :--- | :-: | :--- |
 | [`RankTwoCertificate.lean`](RankTwoCertificate.lean) | 22 | Integral reflection certificates: exact periods, affine drift, the golden obstruction |
 | [`DihedralBridge.lean`](DihedralBridge.lean) | 22 | The isomorphism `(CoxeterMatrix.I m).Group ≃* DihedralGroup (m + 2)` |
-| [`RankTwoClassification.lean`](RankTwoClassification.lean) | 25 | The finite/affine boundary for every representative, and the Tits-form trichotomy as an if-and-only-if with the signature computed on all three sides |
-| | **69** | |
+| [`RankTwoClassification.lean`](RankTwoClassification.lean) | 43 | The finite/affine boundary for every representative, and the Tits-form trichotomy as an if-and-only-if with the signature computed on all three sides |
+| | **87** | |
 
 The theorem is mathematically standard; the contribution is a checked formalization against
 Mathlib's actual `CoxeterMatrix.I` and `DihedralGroup`, a rank-two step toward a
