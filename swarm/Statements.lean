@@ -184,4 +184,11 @@ theorem no_integral_period_five (a b : ℕ) :
     ¬ HasExactPeriod (step (a : ℤ) (b : ℤ)) 5 := by
   sorry
 
+
+/-- The rank-three finite type `A₃`: Mathlib's Cartan matrix `CartanMatrix.A 3` is a finite-Cartan
+matrix (positive definite up to a positive diagonal symmetrisation), the first step past rank two.
+Its form is `x₀² + (x₀−x₁)² + (x₁−x₂)² + x₂²` with diagonal weights `1`. -/
+theorem A3_isFiniteCartan : (CartanMatrix.A 3).IsFiniteCartan := by
+  sorry
+
 end OperatorFirst.CoxeterRankTwo
