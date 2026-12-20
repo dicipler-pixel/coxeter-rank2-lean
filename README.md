@@ -5,7 +5,7 @@
 **The rank-two Coxeter group `I₂(m + 2)` is the dihedral group of order `2(m + 2)`, checked against Mathlib's own objects, with exact integral certificates for the finite and affine rank-two cases.**
 
 [![Lean proof check](https://github.com/dicipler-pixel/coxeter-rank2-lean/actions/workflows/build.yml/badge.svg)](https://github.com/dicipler-pixel/coxeter-rank2-lean/actions/workflows/build.yml)
-![Lean](https://img.shields.io/badge/Lean-v4.33.0-blue)
+![Lean](https://img.shields.io/badge/Lean-v4.35.0-blue)
 ![Theorems](https://img.shields.io/badge/theorems-89-2EA043)
 ![sorry](https://img.shields.io/badge/sorry-0-2EA043)
 ![Code: MIT](https://img.shields.io/badge/code-MIT-lightgrey)
@@ -84,7 +84,7 @@ computer-verified finite/affine Coxeter classification.
 
 Every push runs [the proof check](.github/workflows/build.yml) on GitHub:
 
-1. **Build**: every module compiles against Lean v4.33.0 and Mathlib `v4.33.0`.
+1. **Build**: every module compiles against Lean v4.35.0 and Mathlib `v4.35.0`.
 2. **Independent replay**: every module is re-checked by Lean's separate kernel checker.
 3. **Axiom audit**: every named theorem depends only on `propext`, `Classical.choice` and
    `Quot.sound`. No `sorry`, no project axioms, no `native_decide`.

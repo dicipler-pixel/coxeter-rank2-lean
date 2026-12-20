@@ -100,10 +100,10 @@ axiom audit with the theorem inventory (`expected_theorems` 56) and the false co
 
 ## Toolchain pin
 
-The repository pins `leanprover/lean4:v4.33.0` with Mathlib `v4.33.0`. This VM's Lean and
-Mathlib are `v4.33.1`. The gate therefore checks under a *different* Mathlib than the
-repository claims, and says so: every report carries `environment.pin_match`, and a
-mismatch prints a warning and is recorded in `verification/gate-report.json`.
+The repository pins `leanprover/lean4:v4.35.0` with Mathlib `v4.35.0` (bumped from 4.33.0 when
+`Matrix.IsFiniteCartan` was first used — that definition does not exist in Mathlib 4.33.0). This
+VM's Lean and Mathlib are also 4.35.0, so the gate now matches the pin; every report still
+records `environment.pin_match`, and a mismatch prints a warning.
 
 `--strict-pin` turns that warning into a FAIL, for use in a pin-exact environment.
 
