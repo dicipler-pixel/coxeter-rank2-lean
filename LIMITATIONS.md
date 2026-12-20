@@ -2,8 +2,10 @@
 
 Lean proves exactly the statements written, under exactly the hypotheses written.
 
-* This is rank two only. The finite/affine classification of Coxeter groups in general is not
-  formalized, and for rank ≥ 3 nothing is claimed.
+* Rank three: one statement only — `A3_isFiniteCartan` (Mathlib's `CartanMatrix.A 3` is
+  finite-Cartan) in `RankThree.lean`. The rank-three classification, the Tits-form signature
+  trichotomy, signatures and the affine side are not formalized. Beyond rank three nothing is
+  claimed.
 * `RankTwoClassification.lean` proves the rank-two boundary in the **integral reflection model**
   of `RankTwoCertificate` (`s₁`, `s₂` acting on `ℤ × ℤ`). It does not prove that those
   reflections generate a Coxeter group, nor that the model is faithful to the Coxeter

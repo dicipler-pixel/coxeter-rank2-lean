@@ -12,4 +12,5 @@ rev = "v4.33.0"
 name = "CoxeterRankTwo"
 # RankTwoTargets is imported by RankTwoClassification; Lake builds only modules listed in
 # roots, so an imported-but-unlisted module fails the build with "unknown module prefix".
-roots = ["RankTwoTargets", "RankTwoCertificate", "DihedralBridge", "RankTwoClassification"]
+roots = ["RankTwoTargets", "RankTwoCertificate", "DihedralBridge", "RankTwoClassification",
+         "RankThree"]

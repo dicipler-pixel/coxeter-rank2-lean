@@ -37,3 +37,4 @@ order5-m5.lean	gate	campaign 4: matrix powers of !![ab-1,-a;b,-1]
 order5-m3.lean	gate	campaign 4: modulus 4 -- proves statement 2 outright, statement 1 vacuously
 order5-m1.lean	archived	campaign 4: five-fold unfolding again, as in the library
 order5-m5-vector.lean	archived	campaign 4: matrix-free cross-check of order5-m5
+a3-m1.lean	gate	rank three: A3_isFiniteCartan by the incidence-matrix Gram factorisation

@@ -57,6 +57,7 @@ Limits, stated so a reviewer knows what the columns do and do not mean:
 | 23 | `golden_product_eq_four_cos_sq` | — | `Real.cos`, `Real.cos_pi_div_five` | trigonometry (`cos(π/5) = (1+√5)/4`); the `H₂ = I₂(5)` context is not formalized |
 | 24 | `order_five_forces_golden_trace` | `HasExactPeriod`, `V`, `iter`, `iter_five`, `step`, `step_one_zero` … (+2) | — | Kac Ch. 4 (crystallographic `m ∈ {2,3,4,6}`); Humphreys Ch. 6 §6.6 |
 | 25 | `no_integral_period_five` | `HasExactPeriod`, `order_five_forces_golden_trace`, `step` | — | as above — the arithmetic content of "`H₂` is not crystallographic" |
+| 26 | `A3_isFiniteCartan` | `A3_posDef` | `CartanMatrix.A_three`, `CartanMatrix.A_apply_le_zero_of_ne`, `Matrix.PosDef.conjTranspose_mul_self` | Mathlib `Matrix.IsFiniteCartan`; Kac Ch. 4 (finite type), Humphreys Ch. 2 (A₃) |
 
 ## The helper lemmas underneath
 
@@ -82,6 +83,7 @@ Limits, stated so a reviewer knows what the columns do and do not mean:
 | `zero_partner_iterate` | `iter`, `step` | — |
 | `zero_partner_odd_iterate` | `iter`, `step`, `zero_partner_iterate` | — |
 | `zero_product_odd_iterate` | `iter`, `step`, `zero_product_iterate` | — |
+| `A3_posDef` | — | `CartanMatrix.A_three`, `Matrix.PosDef.conjTranspose_mul_self` |
 
 ## Reading the table against `AUDIT.md`
 

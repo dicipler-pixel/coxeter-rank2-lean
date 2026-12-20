@@ -11,14 +11,19 @@
   {
    "module": "RankTwoClassification",
    "path": "RankTwoClassification.lean"
+  },
+  {
+   "module": "RankThree",
+   "path": "RankThree.lean"
   }
  ],
- "expected_theorems": 87,
+ "expected_theorems": 89,
  "expected_false_controls": 1,
  "root_imports": [
   "RankTwoCertificate",
   "DihedralBridge",
-  "RankTwoClassification"
+  "RankTwoClassification",
+  "RankThree"
  ],
  "definition_modules": [
   "RankTwoTargets"
